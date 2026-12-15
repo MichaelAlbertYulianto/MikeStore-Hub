@@ -1,3 +1,4 @@
 # Name|file|tag|description
 Auto PTHT|ptht_enc.lua|NEW|Plant and harvest trees across the world
 PNB|pnb_enc.lua|NEW|Place and break blocks next to you
+Rotasi PNB + PTHT|rotasi_enc.lua|NEW|PNB while trees grow, PTHT when ready, then repeat
