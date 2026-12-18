@@ -2,3 +2,4 @@
 Rotasi PNB + PTHT|rotasi_enc.lua|RECOMMENDED TO RUN  FOR FARMING|PNB until blocks run out, then PTHT, then back
 Auto PTHT|ptht_enc.lua|OLD|Plant and harvest trees across the world
 PNB|pnb_enc.lua|OLD|Place and break blocks next to you
+Take Floating|takefloat_enc.lua|NEW|Collect floating items by ID (gems default), sweeps the whole world
